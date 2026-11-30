@@ -314,8 +314,8 @@ print(
     average_reward
 )
 
-print("Name:Jothi Ganesh P")
-print("Reg no:212224240065")
+print("Name:Jaihari S")
+print("Reg no:212225230109")
 
 # -------------------------------------------------
 # Plot Learning Curve
@@ -344,9 +344,11 @@ env.close()
 ```
 
 ## Output
+<img width="502" height="620" alt="image" src="https://github.com/user-attachments/assets/9fe88af7-9899-4a14-8a75-d4d0ee3f782b" />
+<img width="337" height="60" alt="image" src="https://github.com/user-attachments/assets/390bb61d-63ee-48bf-b728-e37519938463" />
 
-<img width="631" height="793" alt="image" src="https://github.com/user-attachments/assets/e92e6fd5-f2e6-4037-b222-528b46269c2a" />
-<img width="897" height="622" alt="Screenshot 2026-09-06 121718" src="https://github.com/user-attachments/assets/3a4e5d4c-ac51-4c90-a6b9-d5b5c77fede7" />
+<img width="867" height="571" alt="image" src="https://github.com/user-attachments/assets/8dbd0e00-2dd2-4ae2-b70b-ab9157f1eea9" />
+
 
 
 
